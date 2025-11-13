@@ -8,7 +8,7 @@
 🏫 *Institución:* ipss  
 🗓️ *Fecha de entrega:* 02'11'2025 
 📱 *Framework:* React Native con Expo Go  
-
+video de la app funcionado https://www.youtube.com/shorts/apo2AbBXeMM
 ---
 
 </div>
